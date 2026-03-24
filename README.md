@@ -7,7 +7,7 @@ This project presents a simple decision tree to determine whether a person shoul
 
 ## 🌳 Decision Tree Diagram
 
-![Decision Tree](tree.png)
+![Decision Tree](tree.jpeg)
 
 ---
 
